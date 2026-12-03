@@ -1,0 +1,1318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10241d">
+
+<title>NMSN Kenya | Knowledge, Guidance & Belonging</title>
+
+<meta name="description" content="New Muslim Support Network Kenya. Islamic learning, mentorship, community support and mosque development.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #10241d;
+  --green2: #193a2c;
+  --gold: #d9ad50;
+  --cream: #f5f2e9;
+  --dark: #18231e;
+  --muted: #68736d;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--dark);
+  background: white;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1160px, calc(100% - 48px));
+  margin: auto;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  position: absolute;
+  z-index: 100;
+  top: 0;
+  width: 100%;
+  color: white;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.nav-inner {
+  height: 82px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.logo-symbol {
+  color: var(--gold);
+  font-size: 32px;
+}
+
+.logo small {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: #d5d8d0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 12px;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-button, .btn-gold {
+  background: var(--gold);
+  color: #18231e;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.menu-button {
+  display: none;
+  color: white;
+  background: transparent;
+  border: 1px solid #ffffff66;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 20px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 760px;
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 145px 0 85px;
+
+  background:
+    linear-gradient(90deg,
+      rgba(8,21,16,.92),
+      rgba(8,21,16,.65)),
+    linear-gradient(0deg,
+      rgba(8,21,16,.65),
+      transparent),
+    url('https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=2200&q=85')
+    center/cover no-repeat;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 1.05;
+  margin-bottom: 22px;
+}
+
+.hero h1 em {
+  color: var(--gold);
+}
+
+.hero-copy {
+  max-width: 510px;
+  font-size: 15px;
+  color: #ffffffc9;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.btn-outline {
+  padding: 12px 20px;
+  border: 1px solid #ffffff80;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.hero-meta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  color: #ffffffa0;
+  font-size: 10px;
+}
+
+/* HERO PANEL */
+
+.hero-panel {
+  background: rgba(10,27,20,.82);
+  backdrop-filter: blur(15px);
+  border: 1px solid #ffffff30;
+  border-radius: 17px;
+  padding: 28px;
+  max-width: 455px;
+  margin-left: auto;
+  box-shadow: 0 25px 80px #0005;
+}
+
+.panel-label {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.hero-panel h2 {
+  font-size: 27px;
+  margin: 20px 0 10px;
+}
+
+.hero-panel p {
+  font-size: 12px;
+  color: #ffffffa8;
+}
+
+.pathway {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.path {
+  background: #ffffff12;
+  border: 1px solid #ffffff12;
+  border-radius: 9px;
+  padding: 14px 10px;
+}
+
+.path strong {
+  display: block;
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+}
+
+.path span {
+  font-size: 10px;
+  color: #ffffffbd;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 95px 0;
+}
+
+.section-heading {
+  max-width: 650px;
+  margin-bottom: 42px;
+}
+
+.section-heading.center {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-heading h2 {
+  font-size: clamp(34px, 4vw, 49px);
+  line-height: 1.15;
+  margin-bottom: 15px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ABOUT */
+
+.about {
+  background: var(--cream);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.about-image {
+  height: 420px;
+  border-radius: 15px;
+  background:
+    linear-gradient(0deg, #10241d55, transparent),
+    url('https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=1100&q=85')
+    center/cover;
+}
+
+.about-text h2 {
+  font-size: clamp(35px, 4vw, 48px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+/* PROGRAMMES */
+
+.programmes {
+  background: white;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.card {
+  padding: 25px 22px;
+  min-height: 225px;
+  border: 1px solid #18231e18;
+  border-radius: 13px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 55px #10241d16;
+  border-color: var(--gold);
+}
+
+.card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #f5f0e3;
+  color: #987322;
+  display: grid;
+  place-items: center;
+  font-size: 21px;
+  margin-bottom: 22px;
+}
+
+.card h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* LEARNING */
+
+.learning {
+  background: var(--green);
+  color: white;
+}
+
+.learning .section-heading p {
+  color: #ffffffa0;
+}
+
+.learning-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.learning-image {
+  height: 420px;
+  border-radius: 15px;
+  background:
+    url('https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=1100&q=85')
+    center/cover;
+}
+
+.learning-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #ffffff20;
+}
+
+.learning-number {
+  color: var(--gold);
+  font: 600 24px 'Playfair Display', serif;
+}
+
+.learning-item h3 {
+  font: 600 15px 'DM Sans', sans-serif;
+  margin-bottom: 5px;
+}
+
+.learning-item p {
+  color: #ffffffa0;
+  font-size: 12px;
+}
+
+/* COMMUNITY */
+
+.community {
+  background: #f8f7f2;
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.feature {
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+  border: 1px solid #18231e12;
+}
+
+.feature-image {
+  height: 190px;
+  background-position: center;
+  background-size: cover;
+}
+
+.feature-body {
+  padding: 22px;
+}
+
+.feature-body h3 {
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.feature-body p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* MOSQUE DEVELOPMENT */
+
+.mosque-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.mosque-image {
+  height: 420px;
+  border-radius: 15px;
+  background:
+    url(Images/jamia-mosque-nairobi.jpg)
+    center/cover;
+}
+
+.mosque-text h2 {
+  font-size: clamp(35px, 4vw, 48px);
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.mosque-text p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.mosque-list {
+  margin: 25px 0;
+}
+
+.mosque-list li {
+  list-style: none;
+  margin: 13px 0;
+  font-size: 13px;
+}
+
+.mosque-list li::before {
+  content: "✦";
+  color: var(--gold);
+  margin-right: 12px;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+  padding-top: 0;
+}
+
+.cta-box {
+  padding: 55px 60px;
+  border-radius: 17px;
+  background:
+    linear-gradient(100deg, #10241df5, #193a2ce8),
+    url('https://images.unsplash.com/photo-1542815417-9c7f6f3a6b15?auto=format&fit=crop&w=1500&q=80')
+    center/cover;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.cta-box h2 {
+  font-size: clamp(30px, 4vw, 43px);
+  margin-bottom: 12px;
+}
+
+.cta-box p {
+  max-width: 540px;
+  font-size: 13px;
+  color: #ffffffad;
+}
+
+/* FOOTER */
+
+footer {
+  background: #0b1913;
+  color: white;
+  padding: 55px 0 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+footer h4 {
+  color: var(--gold);
+  font-size: 11px;
+  margin-bottom: 17px;
+  letter-spacing: 2px;
+}
+
+footer p, footer a {
+  color: #ffffff90;
+  font-size: 11px;
+}
+
+.footer-links {
+  display: grid;
+  gap: 10px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #ffffff20;
+  margin-top: 40px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  color: #ffffff70;
+  font-size: 10px;
+}
+
+/* TABLET */
+
+@media(max-width: 900px) {
+  .hero-grid,
+  .about-grid,
+  .learning-grid,
+  .mosque-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero-panel {
+    margin: 0;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .community-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE */
+
+@media(max-width: 640px) {
+
+  .container {
+    width: calc(100% - 34px);
+  }
+
+  .nav-inner {
+    height: 70px;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: var(--green);
+    padding: 25px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 125px 0 65px;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 47px;
+  }
+
+  .hero-copy {
+    font-size: 14px;
+  }
+
+  .hero-panel {
+    padding: 22px;
+  }
+
+  section {
+    padding: 70px 0;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .card {
+    padding: 18px 14px;
+    min-height: 210px;
+  }
+
+  .card h3 {
+    font-size: 16px;
+  }
+
+  .card p {
+    font-size: 11px;
+  }
+
+  .community-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image,
+  .learning-image,
+  .mosque-image {
+    height: 290px;
+  }
+
+  .cta-box {
+    display: block;
+    padding: 35px 25px;
+  }
+
+  .cta-box .btn-gold {
+    margin-top: 22px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 18px;
+  }
+
+  .footer-grid > div:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media(max-width: 370px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+  <div class="container nav-inner">
+
+    <a href="#home" class="logo">
+      <span class="logo-symbol">✺</span>
+      <span>
+        NMSN KENYA
+        <small>NEW MUSLIM SUPPORT NETWORK</small>
+      </span>
+    </a>
+
+    <button class="menu-button" id="menuButton"
+      aria-label="Toggle navigation"
+      aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#programmes">Our Work</a>
+      <a href="#learning">Learn Islam</a>
+      <a href="#mosques">Mosque Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#get-involved" class="nav-button">Get Involved</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+  <div class="container hero-grid">
+
+    <div>
+
+      <div class="eyebrow">
+        Knowledge · Guidance · Belonging
+      </div>
+
+      <h1>
+        A place to learn.<br>
+        <em>A community to belong.</em>
+      </h1>
+
+      <p class="hero-copy">
+        Walking alongside new Muslims and those exploring Islam
+        through authentic learning, personal guidance and practical
+        community support.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#learning" class="btn-gold">
+          Explore Learning ↗
+        </a>
+
+        <a href="#get-involved" class="btn-outline">
+          Get Involved
+        </a>
+      </div>
+
+      <div class="hero-meta">
+        <span>Kenya-wide vision</span>
+        <span>Nairobi pilot</span>
+        <span>Community-led</span>
+      </div>
+
+    </div>
+
+    <div class="hero-panel">
+
+      <div class="panel-label">
+        THE JOURNEY CONTINUES
+      </div>
+
+      <h2>Knowledge for every step.</h2>
+
+      <p>
+        A welcoming pathway from first questions to confident
+        practice and community connection.
+      </p>
+
+      <div class="pathway">
+
+        <div class="path">
+          <strong>01</strong>
+          <span>Discover</span>
+        </div>
+
+        <div class="path">
+          <strong>02</strong>
+          <span>Learn</span>
+        </div>
+
+        <div class="path">
+          <strong>03</strong>
+          <span>Belong</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+  <div class="container about-grid">
+
+    <div class="about-image"></div>
+
+    <div class="about-text">
+
+      <div class="eyebrow">Who We Are</div>
+
+      <h2>
+        Faith grows through knowledge,
+        care and connection.
+      </h2>
+
+      <p>
+        New Muslim Support Network Kenya is an independent
+        initiative being developed to make Islamic learning
+        and community support easier to access.
+      </p>
+
+      <p>
+        We work towards a connected network of learners,
+        mentors, scholars and participating mosques,
+        beginning with a Nairobi pilot.
+      </p>
+
+      <a href="#programmes" class="btn-gold">
+        Discover Our Work →
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CORE OBJECTIVES / PROGRAMMES -->
+
+<section class="programmes" id="programmes">
+
+  <div class="container">
+
+    <div class="section-heading center">
+
+      <div class="eyebrow">What We Do</div>
+
+      <h2>Support for the whole journey.</h2>
+
+      <p>
+        Practical programmes shaped around learning,
+        belonging and stronger communities.
+      </p>
+
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="card-icon">✧</div>
+        <h3>Islamic Learning</h3>
+        <p>
+          Foundational knowledge, guided classes
+          and ongoing learning opportunities.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">♧</div>
+        <h3>Mentorship</h3>
+        <p>
+          Connect with trusted mentors, teachers
+          and welcoming local communities.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">♡</div>
+        <h3>Practical Support</h3>
+        <p>
+          Welfare guidance, referrals and support
+          when it is needed.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">⌖</div>
+        <h3>Mosque Development</h3>
+        <p>
+          Support approved water, sanitation
+          and learning-space improvements.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">◎</div>
+        <h3>Community Connection</h3>
+        <p>
+          Build relationships and encourage service,
+          care and participation.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">▤</div>
+        <h3>National Network</h3>
+        <p>
+          Connect learners with verified learning
+          centres and mosque contacts.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">◷</div>
+        <h3>Events & Follow-up</h3>
+        <p>
+          Join workshops, learning circles
+          and continuing programmes.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">↗</div>
+        <h3>Research & Impact</h3>
+        <p>
+          Understand community needs and
+          share accountable progress.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ISLAMIC EDUCATION -->
+
+<section class="learning" id="learning">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div class="eyebrow">Learn Islam</div>
+
+      <h2>
+        Start with the foundations.<br>
+        Grow with confidence.
+      </h2>
+
+      <p>
+        Accessible learning, guided by qualified teachers
+        and shaped around each person's pace and questions.
+      </p>
+
+    </div>
+
+    <div class="learning-grid">
+
+      <div class="learning-image"></div>
+
+      <div>
+
+        <div class="learning-item">
+          <span class="learning-number">01</span>
+          <div>
+            <h3>Understanding Faith</h3>
+            <p>
+              Belief, the Shahada, the Qur'an
+              and the Prophetic example.
+            </p>
+          </div>
+        </div>
+
+        <div class="learning-item">
+          <span class="learning-number">02</span>
+          <div>
+            <h3>Everyday Worship</h3>
+            <p>
+              Purification, salah, fasting
+              and the foundations of practice.
+            </p>
+          </div>
+        </div>
+
+        <div class="learning-item">
+          <span class="learning-number">03</span>
+          <div>
+            <h3>Living the Values</h3>
+            <p>
+              Character, relationships, responsibility
+              and community life.
+            </p>
+          </div>
+        </div>
+
+        <div class="learning-item">
+          <span class="learning-number">04</span>
+          <div>
+            <h3>Keep Learning</h3>
+            <p>
+              Ongoing classes, mentorship
+              and opportunities to ask questions.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- COMMUNITY SUPPORT -->
+
+<section class="community">
+
+  <div class="container">
+
+    <div class="section-heading center">
+
+      <div class="eyebrow">Stronger Together</div>
+
+      <h2>Connection beyond the classroom.</h2>
+
+      <p>
+        Learning is only one part of the journey.
+        Support and belonging matter too.
+      </p>
+
+    </div>
+
+    <div class="community-grid">
+
+      <div class="feature">
+
+        <div class="feature-image"
+          style="background-image:url('Images/pexels-apyfz-30947036.jpg')">
+        </div>
+
+        <div class="feature-body">
+          <h3>Find Your Community</h3>
+          <p>
+            Discover welcoming learning spaces,
+            mosque connections and activities.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="feature">
+
+        <div class="feature-image"
+          style="background-image:url('Images/Connections.jpg')">
+        </div>
+
+        <div class="feature-body">
+          <h3>Walk Alongside Others</h3>
+          <p>
+            Build supportive relationships through
+            mentorship and peer connection.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="feature">
+
+        <div class="feature-image"
+          style="background-image:url('Images/Community\ Service.jpg')">
+        </div>
+
+        <div class="feature-body">
+          <h3>Serve With Purpose</h3>
+          <p>
+            Take part in practical acts of care
+            and community development.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- MOSQUE DEVELOPMENT -->
+
+<section id="mosques">
+
+  <div class="container mosque-grid">
+
+    <div class="mosque-image"></div>
+
+    <div class="mosque-text">
+
+      <div class="eyebrow">Mosque Development</div>
+
+      <h2>
+        Stronger facilities.
+        Stronger communities.
+      </h2>
+
+      <p>
+        Working with mosque leadership to identify
+        practical needs and support approved improvements.
+      </p>
+
+      <ul class="mosque-list">
+        <li>Clean water and reliable storage</li>
+        <li>Ablution and sanitation facilities</li>
+        <li>Welcoming spaces for learning</li>
+        <li>Transparent, documented projects</li>
+      </ul>
+
+      <a href="#get-involved" class="btn-gold">
+        Explore Partnership →
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta" id="get-involved">
+
+  <div class="container">
+
+    <div class="cta-box">
+
+      <div>
+
+        <div class="eyebrow">Be Part of the Journey</div>
+
+        <h2>
+          Knowledge is shared.<br>
+          Belonging is built together.
+        </h2>
+
+        <p>
+          Whether you want to learn, mentor, host a programme
+          or support a verified community project,
+          there is a place to contribute.
+        </p>
+
+      </div>
+
+      <a href="#contact" class="btn-gold">
+        Connect With Us ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+
+        <div class="logo">
+          <span class="logo-symbol">✺</span>
+          <span>
+            NMSN KENYA
+            <small>NEW MUSLIM SUPPORT NETWORK</small>
+          </span>
+        </div>
+
+        <p style="margin-top:18px;max-width:270px">
+          A journey of learning. A lifetime of belonging.
+          An independent initiative in development,
+          beginning with a Nairobi pilot.
+        </p>
+
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <div class="footer-links">
+          <a href="#about">About Us</a>
+          <a href="#programmes">Our Work</a>
+          <a href="#learning">Learn Islam</a>
+          <a href="#mosques">Mosque Projects</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Participate</h4>
+        <div class="footer-links">
+          <a href="#get-involved">Become a Mentor</a>
+          <a href="#get-involved">Partner With Us</a>
+          <a href="#get-involved">Support a Project</a>
+          <a href="#get-involved">Join a Programme</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-links">
+          <a href="mailto:YOUR-EMAIL@example.com">
+            Email Us
+          </a>
+          <span>Nairobi, Kenya</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <span>
+        © <span id="year"></span> NMSN Kenya.
+      </span>
+
+      <span>
+        Knowledge · Guidance · Belonging
+      </span>
+
+    </div>
+
+  </div>
+
+</footer>
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuButton = document.getElementById('menuButton');
+const navLinks = document.getElementById('navLinks');
+
+menuButton.addEventListener('click', function() {
+
+  const isOpen = navLinks.classList.toggle('active');
+
+  menuButton.setAttribute('aria-expanded', isOpen);
+
+  menuButton.textContent = isOpen ? '✕' : '☰';
+
+});
+
+// CLOSE MENU AFTER CLICKING A LINK
+
+navLinks.querySelectorAll('a').forEach(function(link) {
+
+  link.addEventListener('click', function() {
+
+    navLinks.classList.remove('active');
+
+    menuButton.setAttribute('aria-expanded', 'false');
+
+    menuButton.textContent = '☰';
+
+  });
+
+});
+
+// AUTOMATIC COPYRIGHT YEAR
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
