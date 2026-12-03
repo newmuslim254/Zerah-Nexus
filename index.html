@@ -19,10 +19,10 @@
 :root {
   --green: #10241d;
   --green2: #193a2c;
-  --gold: #d9ad50;
+  --gold: #f1be4e;
   --cream: #f5f2e9;
-  --dark: #18231e;
-  --muted: #68736d;
+  --dark: #101412;
+  --muted: #323a37;
   --white: #ffffff;
 }
 
@@ -715,6 +715,30 @@ footer p, footer a {
     font-size: 40px;
   }
 }
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-image {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+}
+
+.logo span {
+  display: flex;
+  flex-direction: column;
+  font-weight: 700;
+}
+
+.logo small {
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
 </style>
 </head>
 
@@ -726,12 +750,12 @@ footer p, footer a {
   <div class="container nav-inner">
 
     <a href="#home" class="logo">
-      <span class="logo-symbol">✺</span>
-      <span>
-        NMSN KENYA
-        <small>NEW MUSLIM SUPPORT NETWORK</small>
-      </span>
-    </a>
+  <img src="Images/NMNS.png" alt="NMSN Kenya Logo" class="logo-image">
+  <span>
+    NMSN KENYA
+    <small>NEW MUSLIM SUPPORT NETWORK</small>
+  </span>
+</a>
 
     <button class="menu-button" id="menuButton"
       aria-label="Toggle navigation"
@@ -849,7 +873,7 @@ footer p, footer a {
       </h2>
 
       <p>
-        New Muslim Support Network Kenya is an independent
+        New Muslim Support Network Kenya is an 
         initiative being developed to make Islamic learning
         and community support easier to access.
       </p>
