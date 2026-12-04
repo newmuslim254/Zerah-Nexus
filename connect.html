@@ -1,0 +1,943 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Connect with NMSN Kenya, discover Vision Tomorrow and get in touch.">
+<title>Connect With Us | NMSN Kenya</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #10271e;
+  --green2: #1d4935;
+  --gold: #d7b46a;
+  --cream: #f7f5ef;
+  --ink: #1c2922;
+  --muted: #292e2b;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background: #fff;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+nav {
+  background: var(--green);
+  color: white;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(215,180,106,.2);
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  color: white;
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.brand small {
+  display: block;
+  color: var(--gold);
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.nav-back {
+  color: #e8d9b5;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.nav-back:hover {
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 80% 25%, rgba(215,180,106,.16), transparent 30%),
+    linear-gradient(135deg, #10271e, #1d4935);
+  color: white;
+  padding: 105px 0 95px;
+}
+
+.hero::before {
+  content: "✧";
+  position: absolute;
+  font-size: 400px;
+  color: rgba(255,255,255,.035);
+  right: 4%;
+  top: -100px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font: 600 clamp(45px,7vw,78px)/1.08 'Playfair Display',serif;
+  margin: 20px 0;
+}
+
+.hero h1 em {
+  color: #e7ce93;
+}
+
+.hero p {
+  max-width: 610px;
+  color: rgba(255,255,255,.77);
+  font-size: 15px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding: 14px 23px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 800;
+  transition: .3s ease;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--green);
+}
+
+.btn-gold:hover {
+  background: #efd69e;
+  transform: translateY(-4px);
+}
+
+.btn-outline {
+  border: 1px solid rgba(255,255,255,.4);
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--green);
+}
+
+/* INTRO */
+
+.intro {
+  padding: 85px 0 35px;
+  text-align: center;
+}
+
+.section-label {
+  color: #98742f;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font: 600 clamp(31px,4vw,45px)/1.2 'Playfair Display',serif;
+  margin: 12px 0;
+}
+
+.section-description {
+  color: var(--muted);
+  font-size: 13px;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* CONTACT CARDS */
+
+.contact-section {
+  padding: 40px 0 90px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+
+.contact-card {
+  position: relative;
+  padding: 30px 24px;
+  background: white;
+  border: 1px solid #eae9e1;
+  border-radius: 14px;
+  transition: .35s ease;
+  overflow: hidden;
+}
+
+.contact-card::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  bottom: 0;
+  left: 0;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: .35s;
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(16,39,30,.09);
+}
+
+.contact-card:hover::after {
+  transform: scaleX(1);
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--cream);
+  color: var(--green);
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.contact-card h3 {
+  font: 21px 'Playfair Display',serif;
+  margin-bottom: 8px;
+}
+
+.contact-card p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 20px;
+  min-height: 42px;
+}
+
+.contact-link {
+  color: #98742f;
+  font-size: 12px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: .3s;
+}
+
+.contact-link:hover {
+  gap: 13px;
+}
+
+/* WHATSAPP CARD */
+
+.whatsapp-card {
+  background: #eff8f0;
+  border-color: #d7e9d9;
+}
+
+.whatsapp-card .contact-icon {
+  background: #d9f0dc;
+  color: #178b48;
+}
+
+/* VISION TOMORROW */
+
+.vision-section {
+  background:
+    radial-gradient(circle at 10% 80%,rgba(215,180,106,.12),transparent 30%),
+    var(--cream);
+  padding: 90px 0;
+}
+
+.vision-card {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(16,39,30,.08);
+  border: 1px solid #ece9df;
+}
+
+.vision-visual {
+  background:
+    radial-gradient(circle,rgba(255,255,255,.1),transparent 60%),
+    linear-gradient(145deg,#071c36,#073e77);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  min-height: 360px;
+}
+
+.vision-visual img {
+  width: 100%;
+  max-width: 310px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 18px rgba(0,0,0,.22));
+  transition: transform .5s ease;
+}
+
+.vision-card:hover .vision-visual img {
+  transform: scale(1.06);
+}
+
+.vision-visual span {
+  color: white;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 20px;
+  text-transform: uppercase;
+}
+
+.vision-info {
+  padding: 50px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.vision-info .eyebrow {
+  color: #98742f;
+}
+
+.vision-info h2 {
+  font: 600 clamp(30px,4vw,43px)/1.15 'Playfair Display',serif;
+  margin: 15px 0;
+}
+
+.vision-info h2 span {
+  color: #98742f;
+}
+
+.vision-info p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+
+.vision-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 5px 0 25px;
+}
+
+.vision-features span {
+  font-size: 10px;
+  padding: 7px 11px;
+  background: var(--cream);
+  color: var(--green);
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+.vision-button {
+  background: var(--green);
+  color: white;
+  width: fit-content;
+}
+
+.vision-button:hover {
+  background: #28543d;
+  transform: translateY(-3px);
+}
+
+/* VIDEO */
+
+.video-section {
+  padding: 90px 0;
+  background: white;
+}
+
+.video-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.video-frame {
+  max-width: 900px;
+  margin: auto;
+  padding: 10px;
+  background: var(--green);
+  border-radius: 15px;
+  box-shadow: 0 20px 55px rgba(16,39,30,.15);
+}
+
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 9px;
+}
+
+.video-caption {
+  text-align: center;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 18px;
+}
+
+/* FINAL INVITATION */
+
+.final-section {
+  background: var(--green);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.final-section::before {
+  content: "✧";
+  position: absolute;
+  font-size: 250px;
+  color: rgba(255,255,255,.04);
+  left: 4%;
+  top: -80px;
+}
+
+.final-section h2 {
+  position: relative;
+  font: 600 clamp(30px,5vw,45px) 'Playfair Display',serif;
+  margin: 15px 0;
+}
+
+.final-section p {
+  max-width: 570px;
+  margin: auto;
+  color: rgba(255,255,255,.72);
+  font-size: 13px;
+}
+
+.final-section .btn {
+  margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #091811;
+  color: rgba(255,255,255,.65);
+  padding: 28px 0;
+  font-size: 11px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+footer a {
+  color: var(--gold);
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.delay-1 { transition-delay: .12s; }
+.delay-2 { transition-delay: .24s; }
+.delay-3 { transition-delay: .36s; }
+
+@keyframes gentleFloat {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+.hero-content {
+  animation: gentleFloat 7s ease-in-out infinite;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  .contact-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .vision-card {
+    grid-template-columns: 1fr;
+  }
+
+  .vision-visual {
+    min-height: 280px;
+  }
+}
+
+@media(max-width:560px) {
+  .hero {
+    padding: 75px 0;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card p {
+    min-height: 0;
+  }
+
+  .vision-info {
+    padding: 32px 23px;
+  }
+
+  .vision-visual {
+    min-height: 230px;
+    padding: 25px;
+  }
+
+  .vision-visual img {
+    max-width: 240px;
+  }
+
+  .intro,
+  .vision-section,
+  .video-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <div class="container nav-inner">
+    <a href="index.html" style="display:inline-flex; align-items:center; justify-content:flex-start; text-decoration:none; line-height:0; flex-shrink:0;">
+    <img src="Images/NMNS.png"
+         alt="NMSN Kenya Logo"
+         style="display:block; width:auto; height:91px; max-width:160px; object-fit:contain; margin:0; padding:0;">
+</a>
+
+    <a href="index.html" class="nav-back">
+      ← Back to Home
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="eyebrow">Knowledge · Guidance · Belonging</div>
+
+      <h1>Every connection<br>begins with <em>a conversation.</em></h1>
+
+      <p>
+        Whether you are looking to learn, collaborate, contribute
+        or simply ask a question, we would love to hear from you.
+        Let's build meaningful connections and create positive change
+        together.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-gold">
+          Get in touch ↗
+        </a>
+
+        <a href="#vision" class="btn btn-outline">
+          Discover Vision Tomorrow
+        </a>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- INTRODUCTION -->
+
+<section class="intro" id="contact">
+  <div class="container">
+
+    <div class="section-label">We are listening</div>
+
+    <h2 class="section-title">Let's Connect.</h2>
+
+    <p class="section-description">
+      Reach us through your preferred channel. We welcome
+      questions, ideas, partnerships and opportunities
+      to work together.
+    </p>
+
+  </div>
+</section>
+
+<!-- CONTACT OPTIONS -->
+
+<section class="contact-section">
+  <div class="container">
+
+    <div class="contact-grid">
+
+      <!-- WHATSAPP -->
+
+      <article class="contact-card whatsapp-card reveal">
+
+        <div class="contact-icon">◉</div>
+
+        <h3>WhatsApp</h3>
+
+        <p>
+          Have a question or want to start a conversation?
+          Chat with us directly.
+        </p>
+
+        <a class="contact-link"
+           href="https://wa.me/254742082219?text=Hello%20NMSN%20Kenya%2C%20I%20would%20like%20to%20connect."
+           target="_blank"
+           rel="noopener">
+          Start a WhatsApp chat ↗
+        </a>
+
+      </article>
+
+      <!-- EMAIL -->
+
+      <article class="contact-card reveal delay-1">
+
+        <div class="contact-icon">✉</div>
+
+        <h3>Email Us</h3>
+
+        <p>
+          For enquiries, proposals, partnerships and
+          formal communication.
+        </p>
+
+        <a class="contact-link"
+           href="mailto:zerahnexus@gmail.com">
+          zerahnexus@gmail.com ↗
+        </a>
+
+      </article>
+
+      <!-- CALL -->
+
+      <article class="contact-card reveal delay-2">
+
+        <div class="contact-icon">☎</div>
+
+        <h3>Call Us</h3>
+
+        <p>
+          Prefer speaking directly? We welcome your call
+          during reasonable hours.
+        </p>
+
+        <a class="contact-link"
+           href="tel:+254742082219">
+          +254 742 082 219 ↗
+        </a>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- VISION TOMORROW -->
+
+<section class="vision-section" id="vision">
+  <div class="container">
+
+    <div style="text-align:center;margin-bottom:38px">
+      <div class="section-label">Introducing a wider vision</div>
+      <h2 class="section-title">Meet Vision Tomorrow.</h2>
+      <p class="section-description">
+        A platform for research, innovation, public understanding
+        and Kenya's long-term aspirations.
+      </p>
+    </div>
+
+    <div class="vision-card reveal">
+
+      <div class="vision-visual">
+
+        <img
+          src="https://visiontomorrow254.github.io/Zerah-Nexus/images/Vision%20Tomorrow.png"
+          alt="Vision Tomorrow official logo"
+          loading="lazy">
+
+        <span>Understand Today · Shape Tomorrow</span>
+
+      </div>
+
+      <div class="vision-info">
+
+        <div class="eyebrow">A new perspective for Kenya</div>
+
+        <h2>Understand today.<br><span>Shape tomorrow.</span></h2>
+
+        <p>
+          Vision Tomorrow is a research-led media, innovation
+          and public-interest platform connecting Kenya's
+          present realities with its long-term aspirations.
+        </p>
+
+        <p>
+          It explores the distance between where Kenya is today
+          and where it wants to go — bringing together evidence,
+          ideas, public conversations and practical solutions.
+        </p>
+
+        <p>
+          Through research, storytelling and collaboration,
+          Vision Tomorrow aims to make complex national questions
+          easier to understand and more useful to act upon.
+        </p>
+
+        <div class="vision-features">
+          <span>Research</span>
+          <span>Innovation</span>
+          <span>Public Interest</span>
+          <span>Kenya's Future</span>
+        </div>
+
+        <a href="https://visiontomorrow254.github.io/Zerah-Nexus/"
+           target="_blank"
+           rel="noopener"
+           class="btn vision-button">
+          Explore Vision Tomorrow ↗
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- YOUTUBE VIDEO -->
+
+<section class="video-section">
+  <div class="container">
+
+    <div class="video-heading">
+      <div class="section-label">Watch and explore</div>
+
+      <h2 class="section-title">A Moment to Discover.</h2>
+
+      <p class="section-description">
+        Take a moment to watch and enjoy the video.
+      </p>
+    </div>
+
+    <div class="video-frame reveal">
+
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/1nK01m87lf8"
+        title="Featured video"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+
+    </div>
+
+    <p class="video-caption">
+      Featured video · Watch directly on this page
+    </p>
+
+  </div>
+</section>
+
+<!-- CLOSING -->
+
+<section class="final-section">
+  <div class="container">
+
+    <div class="eyebrow">The next step starts here</div>
+
+    <h2>Let's make something meaningful together.</h2>
+
+    <p>
+      Every idea, conversation and act of collaboration
+      has the potential to make a difference.
+      We look forward to hearing from you.
+    </p>
+
+    <a href="https://wa.me/254742082219?text=Hello%2C%20I%20would%20like%20to%20connect."
+       target="_blank"
+       rel="noopener"
+       class="btn btn-gold">
+      Let's Talk on WhatsApp ↗
+    </a>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container footer-inner">
+
+    <div>
+      <strong style="color:white;letter-spacing:2px">
+        NMSN KENYA
+      </strong>
+      <br>
+      Knowledge · Guidance · Belonging
+    </div>
+
+    <div>
+      <a href="index.html">Home</a>
+      &nbsp; · &nbsp;
+      <a href="connect.html">Connect</a>
+      &nbsp; · &nbsp;
+      <a href="learn-islam.html">Learn Islam</a>
+    </div>
+
+    <div>
+      © <span id="year"></span> NMSN Kenya
+    </div>
+
+  </div>
+</footer>
+
+<script>
+/* AUTOMATIC YEAR */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+/* SCROLL REVEAL ANIMATIONS */
+
+const revealItems = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add("visible");
+
+          observer.unobserve(entry.target);
+        }
+
+      });
+
+    },
+    { threshold: 0.12 }
+  );
+
+  revealItems.forEach(item => {
+    revealObserver.observe(item);
+  });
+
+} else {
+
+  revealItems.forEach(item => {
+    item.classList.add("visible");
+  });
+
+}
+</script>
+
+</body>
+</html>
