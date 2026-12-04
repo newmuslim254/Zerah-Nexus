@@ -428,6 +428,14 @@ section {
   gap: 18px;
 }
 
+.community-cards {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.community .section-heading:not(.center) {
+  margin: 58px 0 30px;
+}
+
 .feature {
   background: white;
   border-radius: 13px;
@@ -594,6 +602,10 @@ footer p, footer a {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .community-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -673,6 +685,10 @@ footer p, footer a {
   }
 
   .community-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .community-cards {
     grid-template-columns: 1fr;
   }
 
@@ -763,7 +779,7 @@ footer p, footer a {
     <nav class="nav-links" id="navLinks">
       <a href="#home">Home</a>
       <a href="#about">About Us</a>
-      <a href="#programmes">Our Work</a>
+      <a href="#stronger-together">Stronger Together</a>
       <a href="#learning">Learn Islam</a>
       <a href="#mosques">NMSM Projects</a>
       <a href="#contact">Contact</a>
@@ -784,18 +800,16 @@ footer p, footer a {
     <div>
 
       <div class="eyebrow">
-        Knowledge · Guidance · Belonging
+        Know · Guide · Build
       </div>
 
       <h1>
-        A place to learn.<br>
-        <em>A community to belong.</em>
+        A foundation for growth.<br>
+        <em>A network for life.</em>
       </h1>
 
       <p class="hero-copy">
-        Walking alongside new Muslims and those exploring Islam
-        through authentic learning, personal guidance and practical
-        community support.
+        Walking alongside new Muslims and those exploring Islam through authentic knowledge, meaningful guidance, and practical community support.
       </p>
 
       <div class="hero-actions">
@@ -825,8 +839,7 @@ footer p, footer a {
       <h2>Knowledge for every step.</h2>
 
       <p>
-        A welcoming pathway from first questions to confident
-        practice and community connection.
+        A welcoming journey from first questions to confident practice, meaningful connection and a lasting sense of belonging.
       </p>
 
       <div class="pathway">
@@ -878,113 +891,14 @@ footer p, footer a {
       </p>
 
       <p>
-        We work towards a connected network of learners,
+        We work towards a connected network of Partners, learners,
         mentors, scholars and participating mosques,
         beginning with a Nairobi pilot.
       </p>
 
-      <a href="#programmes" class="btn-gold">
+      <a href="#stronger-together" class="btn-gold">
         Discover Our Work →
       </a>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- CORE OBJECTIVES / PROGRAMMES -->
-
-<section class="programmes" id="programmes">
-
-  <div class="container">
-
-    <div class="section-heading center">
-
-      <div class="eyebrow">What We Do</div>
-
-      <h2>Support for the whole journey.</h2>
-
-      <p>
-        Practical programmes shaped around learning,
-        belonging and stronger communities.
-      </p>
-
-    </div>
-
-    <div class="cards">
-
-      <div class="card">
-        <div class="card-icon">✧</div>
-        <h3>Islamic Learning</h3>
-        <p>
-          Foundational knowledge, guided classes
-          and ongoing learning opportunities.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">♧</div>
-        <h3>Mentorship</h3>
-        <p>
-          Connect with trusted mentors, teachers
-          and welcoming local communities.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">♡</div>
-        <h3>Practical Support</h3>
-        <p>
-          Welfare guidance, referrals and support
-          when it is needed.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">⌖</div>
-        <h3>Mosque Development</h3>
-        <p>
-          Support approved water, sanitation
-          and learning-space improvements.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">◎</div>
-        <h3>Community Connection</h3>
-        <p>
-          Build relationships and encourage service,
-          care and participation.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">▤</div>
-        <h3>National Network</h3>
-        <p>
-          Connect learners with verified learning
-          centres and mosque contacts.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">◷</div>
-        <h3>Events & Follow-up</h3>
-        <p>
-          Join workshops, learning circles
-          and continuing programmes.
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">↗</div>
-        <h3>Research & Impact</h3>
-        <p>
-          Understand community needs and
-          share accountable progress.
-        </p>
-      </div>
 
     </div>
 
@@ -1174,73 +1088,65 @@ document.querySelectorAll('.learn-curtain-btn').forEach(button => {
 
 </section>
 
-<!-- COMMUNITY SUPPORT -->
+<!-- STRONGER TOGETHER / WHAT WE DO -->
 
-<section class="community">
+<section class="community" id="stronger-together">
 
   <div class="container">
 
     <div class="section-heading center">
-
       <div class="eyebrow">Stronger Together</div>
-
-      <h2>Connection beyond the classroom.</h2>
-
+      <h2>Beyond learning. Building a community.</h2>
       <p>
-        Learning is only one part of the journey.
-        Support and belonging matter too.
+        Learning is only the beginning. We believe every new Muslim deserves
+        guidance, meaningful relationships and a community that walks alongside them.
       </p>
-
     </div>
 
-    <div class="community-grid">
+    <div class="section-heading">
+      <div class="eyebrow">What We Do</div>
+      <h2>Support for the whole journey.</h2>
+      <p>
+        Practical programmes shaped around learning, belonging and stronger communities.
+      </p>
+    </div>
 
-      <div class="feature">
+    <div class="cards community-cards">
 
-        <div class="feature-image"
-          style="background-image:url('Images/pexels-apyfz-30947036.jpg')">
-        </div>
-
-        <div class="feature-body">
-          <h3>Find Your Community</h3>
-          <p>
-            Discover welcoming learning spaces,
-            mosque connections and activities.
-          </p>
-        </div>
-
+      <div class="card">
+        <div class="card-icon">♧</div>
+        <h3>Mentorship</h3>
+        <p>Connect with trusted mentors, teachers and welcoming local communities.</p>
       </div>
 
-      <div class="feature">
-
-        <div class="feature-image"
-          style="background-image:url('Images/Connections.jpg')">
-        </div>
-
-        <div class="feature-body">
-          <h3>Walk Alongside Others</h3>
-          <p>
-            Build supportive relationships through
-            mentorship and peer connection.
-          </p>
-        </div>
-
+      <div class="card">
+        <div class="card-icon">♡</div>
+        <h3>Practical Support</h3>
+        <p>Access welfare guidance, referrals and practical support when it is needed.</p>
       </div>
 
-      <div class="feature">
+      <div class="card">
+        <div class="card-icon">◎</div>
+        <h3>Community Connection</h3>
+        <p>Build meaningful relationships and encourage care, service and participation.</p>
+      </div>
 
-        <div class="feature-image"
-          style="background-image:url('Images/Community\ Service.jpg')">
-        </div>
+      <div class="card">
+        <div class="card-icon">◷</div>
+        <h3>Events &amp; Follow-up</h3>
+        <p>Take part in workshops, learning circles and continuing programmes.</p>
+      </div>
 
-        <div class="feature-body">
-          <h3>Serve With Purpose</h3>
-          <p>
-            Take part in practical acts of care
-            and community development.
-          </p>
-        </div>
+      <div class="card">
+        <div class="card-icon">▤</div>
+        <h3>National Network</h3>
+        <p>Connect learners with verified learning centres, mentors and mosque contacts.</p>
+      </div>
 
+      <div class="card">
+        <div class="card-icon">↗</div>
+        <h3>Research &amp; Impact</h3>
+        <p>Understand community needs and share accountable progress and outcomes.</p>
       </div>
 
     </div>
@@ -1259,7 +1165,7 @@ document.querySelectorAll('.learn-curtain-btn').forEach(button => {
 
     <div class="mosque-text">
 
-      <div class="eyebrow">Mosque Development</div>
+      <div class="eyebrow">Development</div>
 
       <h2>
         Stronger facilities.
@@ -1302,7 +1208,7 @@ document.querySelectorAll('.learn-curtain-btn').forEach(button => {
 
         <h2>
           Knowledge is shared.<br>
-          Belonging is built together.
+          Unity is built together.
         </h2>
 
         <p>
@@ -1356,7 +1262,7 @@ document.querySelectorAll('.learn-curtain-btn').forEach(button => {
         <h4>Explore</h4>
         <div class="footer-links">
           <a href="#about">About Us</a>
-          <a href="#programmes">Our Work</a>
+          <a href="#stronger-together">Stronger Together</a>
           <a href="#learning">Learn Islam</a>
           <a href="#mosques">Mosque Projects</a>
         </div>
