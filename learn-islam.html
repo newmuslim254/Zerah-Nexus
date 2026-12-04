@@ -1,0 +1,1236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A welcoming beginner's guide to Islam by NMSN Kenya.">
+<title>Your First Steps in Islam | NMSN Kenya</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #10271e;
+  --green2: #1c4935;
+  --gold: #d7b46a;
+  --cream: #f7f5ef;
+  --ink: #1c2922;
+  --muted: #69766e;
+  --white: #ffffff;
+  --line: #e8e7df;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background: white;
+  line-height: 1.7;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+nav {
+  background: var(--green);
+  color: white;
+  padding: 17px 0;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.logo small {
+  display: block;
+  font-size: 8px;
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+.nav-back {
+  font-size: 12px;
+  color: #e8d9b5;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(215,180,106,.18), transparent 35%),
+    linear-gradient(135deg, #10271e, #1c4935);
+  color: white;
+  padding: 95px 0 85px;
+}
+
+.hero:after {
+  content: "۞";
+  position: absolute;
+  right: 4%;
+  top: -100px;
+  font-size: 420px;
+  color: rgba(255,255,255,.035);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 55px;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font: 600 clamp(43px, 6vw, 70px)/1.08 'Playfair Display', serif;
+  margin: 18px 0;
+}
+
+.hero h1 em { color: #e3c985; }
+
+.hero p {
+  color: rgba(255,255,255,.78);
+  max-width: 570px;
+  font-size: 15px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 20px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--green);
+}
+
+.btn-gold:hover {
+  background: #efd18e;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 1px solid rgba(255,255,255,.4);
+  color: white;
+}
+
+.hero-card {
+  padding: 30px;
+  border: 1px solid rgba(255,255,255,.2);
+  background: rgba(255,255,255,.07);
+  border-radius: 17px;
+  animation: float 5s ease-in-out infinite;
+  backdrop-filter: blur(10px);
+}
+
+.arabic {
+  font-family: serif;
+  direction: rtl;
+  unicode-bidi: plaintext;
+  line-height: 2;
+}
+
+.hero-card .arabic {
+  text-align: center;
+  color: #f3e5bd;
+  font-size: 38px;
+}
+
+.hero-card .translit {
+  text-align: center;
+  font: italic 17px 'Playfair Display', serif;
+}
+
+.hero-card p {
+  text-align: center;
+  font-size: 12px;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+/* QUICK NAVIGATION */
+
+.quick-nav {
+  background: var(--cream);
+  padding: 22px 0;
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+}
+
+.quick-grid a {
+  background: white;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font-size: 11px;
+  font-weight: 700;
+  transition: .2s;
+}
+
+.quick-grid a:hover {
+  border-color: var(--gold);
+  transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+
+section.content { padding: 80px 0; }
+
+.section-title {
+  max-width: 700px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.section-title h2 {
+  font: 600 clamp(32px,4vw,46px)/1.2 'Playfair Display',serif;
+  margin: 12px 0;
+}
+
+.section-title p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.gold { color: #9b762d; }
+
+/* ISLAM AND IBRAHIM */
+
+.origin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.origin-image {
+  min-height: 350px;
+  border-radius: 15px;
+  background:
+    linear-gradient(0deg,rgba(0,0,0,.5),transparent),
+    url('https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=1100&q=85') center/cover;
+  display: flex;
+  align-items: end;
+  padding: 25px;
+  color: white;
+  font: 24px 'Playfair Display',serif;
+}
+
+.origin-text h3 {
+  font: 600 27px 'Playfair Display',serif;
+  margin-top: 0;
+}
+
+.origin-text p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.quote {
+  background: var(--cream);
+  border-left: 3px solid var(--gold);
+  padding: 16px;
+  font-size: 13px;
+  margin: 20px 0;
+}
+
+.quote strong {
+  display: block;
+  margin-top: 8px;
+  color: #92702f;
+  font-size: 11px;
+}
+
+/* WUDU */
+
+.wudu-section { background: var(--cream); }
+
+.wudu-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.dark-card {
+  background: var(--green);
+  color: white;
+  border-radius: 14px;
+  padding: 25px;
+}
+
+.dark-card h3 {
+  font: 24px 'Playfair Display',serif;
+}
+
+.dark-card p {
+  font-size: 12px;
+  color: rgba(255,255,255,.72);
+}
+
+.dua {
+  border-top: 1px solid rgba(255,255,255,.2);
+  margin-top: 18px;
+  padding-top: 15px;
+}
+
+.dua .arabic {
+  color: #f0d99e;
+  font-size: 23px;
+}
+
+.dua small {
+  display: block;
+  color: rgba(255,255,255,.7);
+  font-size: 11px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+}
+
+.step {
+  background: white;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  display: flex;
+  gap: 12px;
+}
+
+.step b {
+  background: #f1ead9;
+  color: #98742d;
+  min-width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+}
+
+.step strong {
+  display: block;
+  font-size: 12px;
+}
+
+.step span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* SHAHADA */
+
+.shahada-card {
+  background: linear-gradient(140deg,var(--green),#204b37);
+  color: white;
+  padding: 38px;
+  border-radius: 17px;
+}
+
+.shahada-card .arabic {
+  text-align: center;
+  color: #f2dda9;
+  font-size: clamp(27px,4vw,43px);
+}
+
+.shahada-card .translit {
+  text-align: center;
+  font: italic 17px 'Playfair Display',serif;
+  margin: 20px 0;
+}
+
+.translation {
+  text-align: center;
+  color: rgba(255,255,255,.8);
+  font-size: 14px;
+}
+
+.words {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.word {
+  text-align: center;
+  background: rgba(255,255,255,.08);
+  padding: 15px;
+  border-radius: 9px;
+}
+
+.word .arabic { font-size: 24px; }
+.word strong {
+  display: block;
+  color: #e8d49e;
+  font-size: 12px;
+}
+.word small {
+  color: rgba(255,255,255,.7);
+  font-size: 10px;
+}
+
+.reasons {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 13px;
+  margin-top: 22px;
+}
+
+.reason {
+  border: 1px solid var(--line);
+  padding: 18px;
+  border-radius: 10px;
+}
+
+.reason h3 {
+  color: #96712d;
+  font: 18px 'Playfair Display',serif;
+}
+
+.reason p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* SALAH */
+
+.salah-section { background: var(--cream); }
+
+.salah-intro {
+  max-width: 760px;
+  margin: 0 auto 30px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.salah-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 13px;
+}
+
+.posture {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.posture h3 {
+  font: 19px 'Playfair Display',serif;
+}
+
+.posture p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.posture .arabic {
+  color: #96712d;
+  font-size: 22px;
+}
+
+.posture small {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.prayer-table {
+  background: white;
+  margin-top: 25px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.prayer-table h3 {
+  padding: 18px;
+  font: 21px 'Playfair Display',serif;
+  margin: 0;
+}
+
+.prayer-row {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.3fr;
+  gap: 12px;
+  padding: 13px 18px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+}
+
+.prayer-row span:nth-child(2) {
+  direction: rtl;
+  text-align: right;
+  font-size: 17px;
+}
+
+/* SOURCES AND NOTES */
+
+.sources {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+}
+
+.source-card {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.source-card h3 {
+  color: #96712d;
+  font: 18px 'Playfair Display',serif;
+}
+
+.source-card p {
+  font: 17px 'Playfair Display',serif;
+}
+
+.source-card small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.note {
+  margin-top: 22px;
+  background: var(--cream);
+  padding: 16px;
+  border-radius: 9px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* CLOSING */
+
+.closing {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.closing h2 {
+  font: 38px 'Playfair Display',serif;
+}
+
+.closing p {
+  color: rgba(255,255,255,.7);
+  max-width: 600px;
+  margin: 0 auto 25px;
+  font-size: 13px;
+}
+
+footer {
+  background: #0b1913;
+  color: rgba(255,255,255,.6);
+  padding: 22px;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media(max-width:800px) {
+  .hero-grid,
+  .origin-grid,
+  .wudu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-grid { grid-template-columns: repeat(2,1fr); }
+  .reasons { grid-template-columns: 1fr 1fr; }
+}
+
+@media(max-width:560px) {
+  .hero { padding: 65px 0; }
+  .hero h1 { font-size: 46px; }
+  .steps,
+  .salah-grid,
+  .sources { grid-template-columns: 1fr; }
+  .words { gap: 7px; }
+  .shahada-card { padding: 23px 15px; }
+  .reasons { grid-template-columns: 1fr; }
+  .prayer-row { font-size: 10px; padding: 11px; }
+  .closing h2 { font-size: 31px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-inner">
+
+  <a class="logo" href="index.html">
+    <img src="Images/NMNS.png" alt="NMSN Kenya - New Muslim Support Network">
+  </a>
+
+  <a class="nav-back" href="index.html">
+    ← Back to Home
+  </a>
+
+</div>
+
+<style>
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo img {
+  height: 95px;
+  width: auto;
+  max-width: 190px;
+  object-fit: contain;
+  display: block;
+  transition: transform .3s ease;
+}
+
+.logo:hover img {
+  transform: scale(1.05);
+}
+
+.nav-back {
+  font-size: 12px;
+  color: #e8d9b5;
+  transition: color .3s ease;
+}
+
+.nav-back:hover {
+  color: #d7b46a;
+}
+
+@media(max-width:480px) {
+  .logo img {
+    height: 45px;
+    max-width: 145px;
+  }
+}
+</style>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">A gentle beginner's guide</div>
+      <h1>Your First Steps in <em>Islam.</em></h1>
+      <p>
+        Welcome. Whether you have recently embraced Islam or are
+        simply exploring, this is a place to begin learning.
+        Discover the foundations of faith, prepare for prayer,
+        understand the Shahada and grow at your own pace.
+      </p>
+      <div class="buttons">
+        <a class="btn btn-gold" href="#islam">Start Learning ↓</a>
+        <a class="btn btn-outline" href="#shahada">Explore Shahada</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="eyebrow">The heart of the message</div>
+      <div class="arabic">لَا إِلَٰهَ إِلَّا اللَّهُ</div>
+      <div class="translit">La ilaha illa Allah</div>
+      <p>There is no deity worthy of worship except Allah.</p>
+    </div>
+  </div>
+</header>
+
+<!-- QUICK LINKS -->
+
+<div class="quick-nav">
+  <div class="container quick-grid">
+    <a href="#islam">01 · Understanding Islam ↘</a>
+    <a href="#wudu">02 · Wudu ↘</a>
+    <a href="#shahada">03 · Shahada ↘</a>
+    <a href="#salah">04 · Salah ↘</a>
+  </div>
+</div>
+
+<!-- UNDERSTANDING ISLAM -->
+
+<section class="content" id="islam">
+  <div class="container">
+
+    <div class="section-title">
+      <div class="eyebrow gold">01 · The beginning</div>
+      <h2>Islam: The Way of the Prophets</h2>
+      <p>
+        Islam teaches devotion to one God, the Creator,
+        and a life built upon faith, mercy and accountability.
+      </p>
+    </div>
+
+    <div class="origin-grid reveal">
+      <div class="origin-image">
+        One God. One message. A legacy of faith.
+      </div>
+
+      <div class="origin-text">
+        <h3>A message carried from Ibrahim (Abraham)</h3>
+
+        <p>
+          Islam teaches that the call to worship one God did not
+          begin with Prophet Muhammad ﷺ. It is the message carried
+          by the prophets, including Adam, Nuh (Noah), Ibrahim
+          (Abraham), Musa (Moses) and Isa (Jesus), peace be upon
+          them all.
+        </p>
+
+        <p>
+          Ibrahim is especially important in Islam. He rejected
+          idolatry and devoted himself to Allah. Together with his
+          son Isma'il, he helped raise the foundations of the
+          Ka'bah in Makkah as a place of worship of the One God.
+        </p>
+
+        <div class="quote">
+          “Indeed, Allah chose Adam and Noah and the family of
+          Abraham and the family of 'Imran over the worlds.”
+          <strong>Qur'an 3:33</strong>
+        </div>
+
+        <p>
+          Muslims believe Prophet Muhammad ﷺ was the final
+          messenger, sent to reaffirm this message and deliver
+          the Qur'an. Islam invites humanity to worship Allah
+          alone and follow the guidance of His messengers.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WUDU -->
+
+<section class="content wudu-section" id="wudu">
+  <div class="container">
+
+    <div class="section-title">
+      <div class="eyebrow gold">02 · Preparing for prayer</div>
+      <h2>Wudu: Prepare to Stand Before Allah</h2>
+      <p>
+        Wudu is the ritual washing performed before salah.
+        It is an act of worship and preparation, helping us
+        approach prayer with cleanliness and intention.
+      </p>
+    </div>
+
+    <div class="wudu-grid reveal">
+
+      <div class="dark-card">
+        <h3>Why does Wudu matter?</h3>
+        <p>
+          The Qur'an instructs believers to wash before prayer
+          (Qur'an 5:6). Wudu reminds us to approach worship
+          with care, cleanliness and humility.
+        </p>
+
+        <div class="dua">
+          <div class="arabic">بِسْمِ اللَّهِ</div>
+          <small>
+            Bismillah — In the name of Allah.
+            Commonly said when beginning Wudu.
+          </small>
+        </div>
+
+        <div class="dua">
+          <div class="arabic">
+            أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ
+            وَحْدَهُ لَا شَرِيكَ لَهُ
+          </div>
+          <small>
+            After Wudu, one may say:
+            I bear witness that none is worthy of worship
+            except Allah alone, without partner.
+          </small>
+        </div>
+
+        <div class="dua">
+          <div class="arabic">
+            وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ
+          </div>
+          <small>
+            And I bear witness that Muhammad is His servant
+            and messenger. (Sahih Muslim)
+          </small>
+        </div>
+      </div>
+
+      <div>
+        <div class="steps">
+
+          <div class="step"><b>1</b><div>
+            <strong>Make your intention</strong>
+            <span>Intend in your heart to perform Wudu for worship.</span>
+          </div></div>
+
+          <div class="step"><b>2</b><div>
+            <strong>Wash your hands</strong>
+            <span>Wash both hands up to the wrists.</span>
+          </div></div>
+
+          <div class="step"><b>3</b><div>
+            <strong>Rinse your mouth and nose</strong>
+            <span>Rinse the mouth and gently rinse the nose.</span>
+          </div></div>
+
+          <div class="step"><b>4</b><div>
+            <strong>Wash your face</strong>
+            <span>Wash the whole face.</span>
+          </div></div>
+
+          <div class="step"><b>5</b><div>
+            <strong>Wash your arms</strong>
+            <span>Wash each arm including the elbows.</span>
+          </div></div>
+
+          <div class="step"><b>6</b><div>
+            <strong>Wipe your head</strong>
+            <span>Wipe over the head with wet hands.</span>
+          </div></div>
+
+          <div class="step"><b>7</b><div>
+            <strong>Wash your feet</strong>
+            <span>Wash both feet including the ankles.</span>
+          </div></div>
+
+          <div class="step"><b>8</b><div>
+            <strong>Remember Allah</strong>
+            <span>Finish with the remembrance taught above.</span>
+          </div></div>
+
+        </div>
+
+        <div class="note">
+          Beginner note: Washing each part once fulfils the basic
+          washing requirement in the commonly taught method;
+          repeating the washing three times is also part of the
+          Prophet's practice. Details can differ between schools
+          of Islamic law. Ask a knowledgeable teacher to demonstrate.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SHAHADA -->
+
+<section class="content" id="shahada">
+  <div class="container">
+
+    <div class="section-title">
+      <div class="eyebrow gold">03 · The declaration of faith</div>
+      <h2>The Shahada: A Sincere Testimony</h2>
+      <p>
+        The Shahada is the testimony by which a person enters Islam.
+        It is a declaration of belief, understood and accepted sincerely.
+      </p>
+    </div>
+
+    <div class="shahada-card reveal">
+
+      <div class="eyebrow" style="text-align:center">
+        Say it. Understand it. Believe it.
+      </div>
+
+      <div class="arabic">
+        أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ،
+        وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ
+      </div>
+
+      <div class="translit">
+        Ash-hadu an la ilaha illa Allah,
+        wa ash-hadu anna Muhammadan rasul Allah.
+      </div>
+
+      <p class="translation">
+        “I bear witness that there is no deity worthy of worship
+        except Allah, and I bear witness that Muhammad is the
+        Messenger of Allah.”
+      </p>
+
+      <div class="words">
+
+        <div class="word">
+          <div class="arabic">أَشْهَدُ</div>
+          <strong>Ash-hadu</strong>
+          <small>I bear witness</small>
+        </div>
+
+        <div class="word">
+          <div class="arabic">لَا إِلَٰهَ إِلَّا اللَّهُ</div>
+          <strong>La ilaha illa Allah</strong>
+          <small>None is worthy of worship except Allah</small>
+        </div>
+
+        <div class="word">
+          <div class="arabic">مُحَمَّدًا</div>
+          <strong>Muhammadan</strong>
+          <small>Muhammad</small>
+        </div>
+
+        <div class="word">
+          <div class="arabic">رَسُولُ اللَّهِ</div>
+          <strong>Rasul Allah</strong>
+          <small>Messenger of Allah</small>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="reasons">
+
+      <article class="reason">
+        <h3>01 · The Qur'an</h3>
+        <p>
+          “So know that there is no deity except Allah...”
+        </p>
+        <small>Qur'an 47:19</small>
+      </article>
+
+      <article class="reason">
+        <h3>02 · Hebrew Bible</h3>
+        <p>
+          “Hear, O Israel: The LORD our God, the LORD is one.”
+        </p>
+        <small>Deuteronomy 6:4</small>
+      </article>
+
+      <article class="reason">
+        <h3>03 · Gospel</h3>
+        <p>
+          “The Lord our God, the Lord is one.”
+        </p>
+        <small>Mark 12:29</small>
+      </article>
+
+    </div>
+
+    <div class="note">
+      The Qur'an honours earlier revelation and prophets, while
+      Muslims understand the Qur'an as the final revelation.
+      These Biblical references are included for interfaith context,
+      not to suggest that the texts are identical.
+
+      A person does not need perfect Arabic pronunciation to embrace
+      Islam. Understanding and sincere belief are essential.
+      A trusted Muslim teacher can support you through the process.
+    </div>
+
+  </div>
+</section>
+
+<!-- SALAH -->
+
+<section class="content salah-section" id="salah">
+  <div class="container">
+
+    <div class="section-title">
+      <div class="eyebrow gold">04 · The daily connection</div>
+      <h2>Salah: Standing Before Allah</h2>
+      <p>
+        Salah is the formal prayer Muslims perform five times each day.
+        It brings remembrance, gratitude, humility and structure
+        into everyday life.
+      </p>
+    </div>
+
+    <p class="salah-intro">
+      Muslims believe the five daily prayers were prescribed during
+      Prophet Muhammad's ﷺ Night Journey and Ascension
+      (Al-Isra' wal-Mi'raj). Prayer is repeatedly commanded in the
+      Qur'an. Salah includes recitation, remembrance and supplication
+      in a set sequence.
+    </p>
+
+    <div class="salah-grid reveal">
+
+      <article class="posture">
+        <h3>1. Standing — Qiyam</h3>
+        <p>
+          Begin with Allahu Akbar. Recite Surah Al-Fatihah and,
+          in the first two rak'ahs, another passage from the Qur'an.
+        </p>
+        <div class="arabic">اللَّهُ أَكْبَرُ</div>
+        <small>Allahu Akbar — Allah is the Greatest.</small>
+      </article>
+
+      <article class="posture">
+        <h3>2. Bowing — Ruku'</h3>
+        <p>
+          Bow with hands on knees, expressing humility
+          and glorifying Allah.
+        </p>
+        <div class="arabic">سُبْحَانَ رَبِّيَ الْعَظِيمِ</div>
+        <small>
+          Subhana Rabbiyal-'Azim — Glory be to my Lord,
+          the Magnificent.
+        </small>
+      </article>
+
+      <article class="posture">
+        <h3>3. Rising from bowing</h3>
+        <p>Rise to standing and praise Allah.</p>
+        <div class="arabic">سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ</div>
+        <small>
+          Sami' Allahu liman hamidah —
+          Allah hears the one who praises Him.
+        </small>
+      </article>
+
+      <article class="posture">
+        <h3>4. Prostration — Sujud</h3>
+        <p>
+          Place the forehead and nose, palms, knees and toes
+          on the ground. This is a position of deep humility.
+        </p>
+        <div class="arabic">سُبْحَانَ رَبِّيَ الْأَعْلَى</div>
+        <small>
+          Subhana Rabbiyal-A'la — Glory be to my Lord,
+          the Most High.
+        </small>
+      </article>
+
+      <article class="posture">
+        <h3>5. Sitting between prostrations</h3>
+        <p>Sit calmly and ask Allah for forgiveness and mercy.</p>
+        <div class="arabic">رَبِّ اغْفِرْ لِي</div>
+        <small>Rabbighfir li — My Lord, forgive me.</small>
+      </article>
+
+      <article class="posture">
+        <h3>6. Final sitting — Tashahhud</h3>
+        <p>
+          Recite the testimony and send blessings upon
+          Prophet Muhammad ﷺ.
+        </p>
+        <div class="arabic">التَّحِيَّاتُ لِلَّهِ</div>
+        <small>
+          At-tahiyyatu lillah — All greetings and prayers are for Allah.
+        </small>
+      </article>
+
+    </div>
+
+    <div class="prayer-table">
+      <h3>The Five Daily Prayers</h3>
+
+      <div class="prayer-row">
+        <span><strong>Prayer</strong></span>
+        <span><strong>Arabic</strong></span>
+        <span><strong>Obligatory rak'ahs</strong></span>
+      </div>
+
+      <div class="prayer-row">
+        <span>Fajr</span><span>الفَجْر</span><span>2</span>
+      </div>
+
+      <div class="prayer-row">
+        <span>Dhuhr</span><span>الظُّهْر</span><span>4</span>
+      </div>
+
+      <div class="prayer-row">
+        <span>'Asr</span><span>العَصْر</span><span>4</span>
+      </div>
+
+      <div class="prayer-row">
+        <span>Maghrib</span><span>المَغْرِب</span><span>3</span>
+      </div>
+
+      <div class="prayer-row">
+        <span>'Isha</span><span>العِشَاء</span><span>4</span>
+      </div>
+    </div>
+
+    <div class="note">
+      This is an introductory overview, not a complete prayer manual.
+      The exact recitations and some details differ among recognised
+      schools of Islamic law. Ask a qualified teacher or local mosque
+      to demonstrate a full prayer.
+
+      Someone new to Islam should not feel overwhelmed or delay
+      seeking guidance because they have not memorised everything yet.
+    </div>
+
+  </div>
+</section>
+
+<!-- FAITH AND CHARACTER -->
+
+<section class="content">
+  <div class="container">
+
+    <div class="section-title">
+      <div class="eyebrow gold">A foundation to remember</div>
+      <h2>Faith, Practice and Good Character</h2>
+      <p>Islam is lived through worship and how we treat others.</p>
+    </div>
+
+    <div class="sources">
+
+      <article class="source-card">
+        <h3>Qur'an · 2:177</h3>
+        <p>
+          “Righteousness is not that you turn your faces
+          toward the east or the west...”
+        </p>
+        <small>
+          The verse connects faith with generosity, prayer,
+          keeping promises and patience.
+        </small>
+      </article>
+
+      <article class="source-card">
+        <h3>Hadith · Bukhari and Muslim</h3>
+        <p>“Actions are judged by intentions.”</p>
+        <small>
+          A reminder that sincerity matters in worship
+          and everyday actions.
+        </small>
+      </article>
+
+    </div>
+
+    <div class="note">
+      Arabic transliteration is an aid, not a perfect representation
+      of Arabic pronunciation. Listen to a qualified teacher or
+      reliable recitation and practise gently.
+
+      This page is an introduction; it does not replace personal
+      instruction from knowledgeable teachers.
+    </div>
+
+  </div>
+</section>
+
+<!-- CLOSING -->
+
+<section class="closing">
+  <div class="eyebrow">You are welcome here</div>
+  <h2>Take the Next Step, at Your Pace.</h2>
+  <p>
+    Questions are part of learning. Connect with a trusted teacher,
+    find a welcoming mosque or join a beginner-friendly learning
+    session through NMSN Kenya.
+  </p>
+  <a href="index.html#contact" class="btn btn-gold">
+    Connect with NMSN Kenya ↗
+  </a>
+</section>
+
+<footer>
+  © <span id="year"></span> NMSN Kenya · New Muslim Support Network
+  <br>
+  <a href="index.html">Return to Homepage ↑</a>
+</footer>
+
+<script>
+/* Automatic footer year */
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+/* Reveal animations */
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealElements.forEach(element => observer.observe(element));
+} else {
+  revealElements.forEach(element =>
+    element.classList.add("visible")
+  );
+}
+</script>
+
+</body>
+</html>
